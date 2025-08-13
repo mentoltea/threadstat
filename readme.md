@@ -15,7 +15,7 @@ To use statistics in a thread you need to:
 
 Example of usage can be found in [example.cpp](./example.cpp).
 
-[Example](./example.mp4)
+![Example](./example.mp4)
 
 ## Internals
 ThreadStat uses ANSI escape sequences to move cursor and edit lines, so it will work only with ANSI-compatible consoles (Most likely, you're using compatible one, unless you're using MS DOS).
